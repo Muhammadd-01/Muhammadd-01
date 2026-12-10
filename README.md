@@ -317,11 +317,11 @@ const affan = {
 | Project | Stack | Updated | Links |
 |---|---|---|---|
 | **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)** | JavaScript | today | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) · [Live](https://meridian-quality-management.vercel.app) |
-| **[RepoFinder AI](https://github.com/Muhammadd-01/RepoFinder_AI)** | JavaScript | yesterday | [Code](https://github.com/Muhammadd-01/RepoFinder_AI) |
-| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)** | TypeScript | 5 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
-| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 19 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
-| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 28 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
-| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 46 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
+| **[RepoFinder AI](https://github.com/Muhammadd-01/RepoFinder_AI)** | JavaScript | 3 days ago | [Code](https://github.com/Muhammadd-01/RepoFinder_AI) |
+| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)** | TypeScript | 6 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
+| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 20 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
+| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 29 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
+| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 48 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
 <!-- LATEST-REPOS:END -->
 
 <details>

@@ -316,12 +316,12 @@ const affan = {
 <!-- LATEST-REPOS:START -->
 | Project | Stack | Updated | Links |
 |---|---|---|---|
-| **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)** | JavaScript | yesterday | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) · [Live](https://meridian-quality-management.vercel.app) |
-| **[RepoFinder AI](https://github.com/Muhammadd-01/RepoFinder_AI)** | JavaScript | 4 days ago | [Code](https://github.com/Muhammadd-01/RepoFinder_AI) |
-| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)** | TypeScript | 7 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
-| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 21 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
-| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 30 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
-| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 49 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
+| **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)** | JavaScript | 2 days ago | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) · [Live](https://meridian-quality-management.vercel.app) |
+| **[RepoFinder AI](https://github.com/Muhammadd-01/RepoFinder_AI)** | JavaScript | 5 days ago | [Code](https://github.com/Muhammadd-01/RepoFinder_AI) |
+| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)** | TypeScript | 8 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
+| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 22 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
+| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 31 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
+| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 50 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
 <!-- LATEST-REPOS:END -->
 
 <details>

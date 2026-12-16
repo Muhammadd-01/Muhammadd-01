@@ -316,12 +316,12 @@ const affan = {
 <!-- LATEST-REPOS:START -->
 | Project | Stack | Updated | Links |
 |---|---|---|---|
-| **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)** | JavaScript | 2 days ago | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) · [Live](https://meridian-quality-management.vercel.app) |
+| **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)** | JavaScript | today | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) · [Live](https://meridian-quality-management.vercel.app) |
 | **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)** | TypeScript | 12 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
-| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 25 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
-| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 34 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
-| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 53 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
-| **[Meridian LMS](https://github.com/Muhammadd-01/Meridian_LMS)** | JavaScript | 53 days ago | [Code](https://github.com/Muhammadd-01/Meridian_LMS) |
+| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 26 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
+| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 35 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
+| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 54 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
+| **[Meridian LMS](https://github.com/Muhammadd-01/Meridian_LMS)** | JavaScript | 54 days ago | [Code](https://github.com/Muhammadd-01/Meridian_LMS) |
 <!-- LATEST-REPOS:END -->
 
 <details>

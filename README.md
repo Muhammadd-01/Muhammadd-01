@@ -317,11 +317,11 @@ const affan = {
 | Project | Stack | Updated | Links |
 |---|---|---|---|
 | **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)** | JavaScript | today | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) · [Live](https://meridian-quality-management.vercel.app) |
-| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)** | TypeScript | 13 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
-| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 27 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
-| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 36 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
-| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 54 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
-| **[Meridian LMS](https://github.com/Muhammadd-01/Meridian_LMS)** | JavaScript | 55 days ago | [Code](https://github.com/Muhammadd-01/Meridian_LMS) |
+| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)** | TypeScript | 14 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
+| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 28 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
+| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 37 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
+| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 55 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
+| **[Meridian LMS](https://github.com/Muhammadd-01/Meridian_LMS)** | JavaScript | 56 days ago | [Code](https://github.com/Muhammadd-01/Meridian_LMS) |
 <!-- LATEST-REPOS:END -->
 
 <details>

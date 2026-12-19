@@ -67,7 +67,7 @@
 <rect x="727.5" y="58" width="220" height="128" rx="14" fill="#0B1A33" fill-opacity=".85" stroke="#38BDF8" stroke-opacity=".35"/>
 <rect x="727.5" y="58" width="220" height="128" rx="14" fill="none" stroke="#00C9FF" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;.08;.3" dur="10.0s" begin="7.12s" repeatCount="indefinite"/></rect>
 <text x="837.5" y="90" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#00C9FF" text-anchor="middle" letter-spacing="1">2025 – 26</text>
-<text x="837.5" y="118" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle" >NexoVate Digital</text>
+<text x="837.5" y="118" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle" >Nexovate Digital</text>
 <text x="837.5" y="144" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#A9BCD6" text-anchor="middle" >Client websites, CRMs</text>
 <text x="837.5" y="164" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#A9BCD6" text-anchor="middle" >&amp; AI tooling as CEO</text>
 <circle cx="837.5" cy="240" r="9" fill="#071d40" stroke="#00C9FF" stroke-width="3"/>

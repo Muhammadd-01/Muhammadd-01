@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://affann-portfolio.vercel.app/">
-    <img src="assets/hero.svg" width="100%" alt="Muhammad Affan: Full-Stack Developer, Flutter Developer, UI/UX Enthusiast. Founder & CEO @ NexoVate Digital, Karachi, Pakistan">
+    <img src="assets/hero.svg" width="100%" alt="Muhammad Affan: Full-Stack Developer, Flutter Developer, UI/UX Enthusiast. Founder & CEO @ Nexovate Digital, Karachi, Pakistan">
   </a>
 </p>
 
@@ -36,13 +36,13 @@
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="34" alt=""> About Me</h2>
 
-I'm **Muhammad Affan**, a full-stack developer, UI/UX enthusiast and the **Founder & CEO of [NexoVate Digital](https://nexovate-digital.vercel.app/)**, based in **Karachi, Pakistan 🇵🇰**. I build complete products end to end: web apps with **React, Next.js and Node**, cross-platform mobile apps with **Flutter**, and **Python + FastAPI** services that put machine learning behind a clean, fast interface.
+I'm **Muhammad Affan**, a full-stack developer, UI/UX enthusiast and the **Founder & CEO of [Nexovate Digital](https://nexovate-digital.com/)**, based in **Karachi, Pakistan 🇵🇰**. I build complete products end to end: web apps with **React, Next.js and Node**, cross-platform mobile apps with **Flutter**, and **Python + FastAPI** services that put machine learning behind a clean, fast interface.
 
 I care about the details users feel: **clean UI, smooth motion, solid performance and scalable architecture**. In early 2026 I worked as a **Junior Mobile Developer (Flutter) in DAMAC Hills, Dubai**. Alongside client work I'm a **Teacher Assistant at Aptech**, helping students with programming logic, debugging and real-world projects, and I'm completing my **Advanced Diploma in Software Engineering (ADSE)**.
 
 <table>
   <tr>
-    <td align="center" width="33%">💼 <b>Role</b><br>Founder &amp; CEO,<br>NexoVate Digital</td>
+    <td align="center" width="33%">💼 <b>Role</b><br>Founder &amp; CEO,<br>Nexovate Digital</td>
     <td align="center" width="33%">📱 <b>Industry experience</b><br>Junior Flutter Developer,<br>DAMAC Hills, Dubai (2026)</td>
     <td align="center" width="33%">🧑‍🏫 <b>Teaching</b><br>Teacher Assistant,<br>Aptech (2024 →)</td>
   </tr>
@@ -67,7 +67,7 @@ const affan = {
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Compass.png" width="34" alt=""> My Journey</h2>
 
 <p align="center">
-  <img src="assets/journey.svg" width="100%" alt="Timeline: 2020-21 Matric at MJM School; 2021-23 Intermediate Pre-Engineering at Superior Govt. College; 2023 started ADSE at Aptech; April 2024 Teacher Assistant at Aptech Metro Star Gate; 2024 web foundations with React, Laravel and ASP.NET Core; 2025 Angular, TypeScript and Flutter; 2025-26 NexoVate Digital; January to March 2026 Junior Flutter Developer in DAMAC Hills, Dubai; 2026 AI, data and games.">
+  <img src="assets/journey.svg" width="100%" alt="Timeline: 2020-21 Matric at MJM School; 2021-23 Intermediate Pre-Engineering at Superior Govt. College; 2023 started ADSE at Aptech; April 2024 Teacher Assistant at Aptech Metro Star Gate; 2024 web foundations with React, Laravel and ASP.NET Core; 2025 Angular, TypeScript and Flutter; 2025-26 Nexovate Digital; January to March 2026 Junior Flutter Developer in DAMAC Hills, Dubai; 2026 AI, data and games.">
 </p>
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="34" alt=""> Experience</h2>
@@ -75,7 +75,7 @@ const affan = {
 <table>
   <tr>
     <td width="26%" valign="top"><b>Founder &amp; CEO</b><br><sub>2025 – Present</sub></td>
-    <td valign="top"><b><a href="https://nexovate-digital.vercel.app/">NexoVate Digital</a></b> · Karachi, Pakistan<br>Lead design and development of client websites, web apps, CRMs, Flutter apps and AI tools, from discovery and UI/UX through deployment on Vercel.</td>
+    <td valign="top"><b><a href="https://nexovate-digital.com/">Nexovate Digital</a></b> · Karachi, Pakistan<br>Lead design and development of client websites, web apps, CRMs, Flutter apps and AI tools, from discovery and UI/UX through deployment on Vercel.</td>
   </tr>
   <tr>
     <td valign="top"><b>Junior Mobile Developer (Flutter)</b><br><sub>Jan 2026 – Mar 2026</sub></td>
@@ -97,21 +97,21 @@ const affan = {
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Office%20Building.png" width="34" alt=""> NexoVate Digital</h2>
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Office%20Building.png" width="34" alt=""> Nexovate Digital</h2>
 
 <table>
   <tr>
     <td width="42%" valign="middle">
-      <img src="website-icon.png" width="56" alt="NexoVate Digital logo"><br>
-      <b>NexoVate Digital</b> is my software studio. We design and build <b>websites, web apps, mobile apps and AI tools</b> for businesses and individuals, from the first wireframe to deployment.<br><br>
+      <img src="website-icon.png" width="56" alt="Nexovate Digital logo"><br>
+      <b>Nexovate Digital</b> is my software studio. We design and build <b>websites, web apps, mobile apps and AI tools</b> for businesses and individuals, from the first wireframe to deployment.<br><br>
       ✦ UI/UX design &amp; branding<br>
       ✦ Full-stack web &amp; SaaS platforms<br>
       ✦ Flutter mobile apps<br>
       ✦ AI automation &amp; data dashboards<br><br>
-      <a href="https://nexovate-digital.vercel.app/"><img src="https://img.shields.io/badge/Visit%20NexoVate%20Digital-0052D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit NexoVate Digital"></a>
+      <a href="https://nexovate-digital.com/"><img src="https://img.shields.io/badge/Visit%20Nexovate%20Digital-0052D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Nexovate Digital"></a>
     </td>
     <td width="58%" valign="middle">
-      <a href="https://nexovate-digital.vercel.app/"><img src="assets/projects/nexovate.jpg" width="100%" alt="NexoVate Digital website: Innovative Software Solutions"></a>
+      <a href="https://nexovate-digital.com/"><img src="assets/projects/nexovate.jpg" width="100%" alt="Nexovate Digital website: Innovative Software Solutions"></a>
     </td>
   </tr>
 </table>
@@ -121,7 +121,7 @@ const affan = {
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="34" alt=""> Featured Projects</h2>
 
 <p align="center">
-  <img src="assets/showcase-3d.svg" width="100%" alt="3D exploded view of three live projects: UrbanTransit IQ, Meridian QM Workspace and NexoVate Digital">
+  <img src="assets/showcase-3d.svg" width="100%" alt="3D exploded view of three live projects: UrbanTransit IQ, Meridian QM Workspace and Nexovate Digital">
 </p>
 
 <table>
@@ -287,8 +287,8 @@ const affan = {
 <table>
   <tr>
     <td width="25%" align="center" valign="top">
-      <a href="https://automation-eight-alpha.vercel.app"><img src="assets/projects/automation.jpg" width="100%" alt="NexoVate client acquisition system"></a><br>
-      <b>NexoVate Outreach CRM</b><br><sub>Client-acquisition automation</sub><br>
+      <a href="https://automation-eight-alpha.vercel.app"><img src="assets/projects/automation.jpg" width="100%" alt="Nexovate client acquisition system"></a><br>
+      <b>Nexovate Outreach CRM</b><br><sub>Client-acquisition automation</sub><br>
       <a href="https://automation-eight-alpha.vercel.app">Live</a> · <a href="https://github.com/Muhammadd-01/Automation">Code</a>
     </td>
     <td width="25%" align="center" valign="top">
@@ -469,7 +469,7 @@ I'm available for **full-time roles** (Flutter / full-stack), **freelance projec
 
 <p align="center">
   Have a project in mind, need a website or app for your business, or want to collaborate on open source?<br>
-  <a href="mailto:affan.work05@gmail.com"><b>Email me</b></a>, message me on <a href="https://www.linkedin.com/in/muhammad-affan-8ab604280"><b>LinkedIn</b></a>, or visit <a href="https://nexovate-digital.vercel.app/"><b>NexoVate Digital</b></a>.
+  <a href="mailto:affan.work05@gmail.com"><b>Email me</b></a>, message me on <a href="https://www.linkedin.com/in/muhammad-affan-8ab604280"><b>LinkedIn</b></a>, or visit <a href="https://nexovate-digital.com/"><b>Nexovate Digital</b></a>.
 </p>
 
 <p align="center">

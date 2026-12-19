@@ -40,7 +40,7 @@
 <circle cx="290.0" cy="216.0" r="4" fill="#fff"><animate attributeName="r" values="4;6;4" dur="2.4s" repeatCount="indefinite"/></circle>
 <circle cx="290.0" cy="216.0" r="4" fill="#fff"><animate attributeName="r" values="4;6;4" dur="2.4s" repeatCount="indefinite"/></circle>
 <circle cx="204.3" cy="202.1" r="4" fill="#fff"><animate attributeName="r" values="4;6;4" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="290.0" y="83.5" font-size="13" font-weight="700" fill="#E6EDF3" text-anchor="middle">Commit</text><text x="290.0" y="99.5" font-size="12" font-weight="800" fill="#00C9FF" text-anchor="middle">288</text>
+<text x="290.0" y="83.5" font-size="13" font-weight="700" fill="#E6EDF3" text-anchor="middle">Commit</text><text x="290.0" y="99.5" font-size="12" font-weight="800" fill="#00C9FF" text-anchor="middle">289</text>
 <text x="485.0" y="214.3" font-size="13" font-weight="700" fill="#E6EDF3" text-anchor="start">Issue</text><text x="485.0" y="230.3" font-size="12" font-weight="800" fill="#00C9FF" text-anchor="start">0</text>
 <text x="410.5" y="328.9" font-size="13" font-weight="700" fill="#E6EDF3" text-anchor="start">PullReq</text><text x="410.5" y="344.9" font-size="12" font-weight="800" fill="#00C9FF" text-anchor="start">0</text>
 <text x="169.5" y="328.9" font-size="13" font-weight="700" fill="#E6EDF3" text-anchor="end">Review</text><text x="169.5" y="344.9" font-size="12" font-weight="800" fill="#00C9FF" text-anchor="end">0</text>

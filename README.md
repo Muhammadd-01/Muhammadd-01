@@ -316,12 +316,12 @@ const affan = {
 <!-- LATEST-REPOS:START -->
 | Project | Stack | Updated | Links |
 |---|---|---|---|
-| **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)** | JavaScript | today | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) · [Live](https://meridian-quality-management.vercel.app) |
-| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)** | TypeScript | 14 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
-| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)** | JavaScript | 28 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
-| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)** | TypeScript | 37 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
-| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)** | HTML | 55 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
-| **[Meridian LMS](https://github.com/Muhammadd-01/Meridian_LMS)** | JavaScript | 56 days ago | [Code](https://github.com/Muhammadd-01/Meridian_LMS) |
+| **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)**<br><sub>Meridian Quality Management: React + Supabase platform for a quality-management consultancy, with a WhatsApp service and admin tools.</sub> | JavaScript | today | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) · [Live](https://meridian-quality-management.vercel.app) |
+| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)**<br><sub>HopeLand Real Estate: property listings website built with Next.js and Supabase.</sub> | TypeScript | 15 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) · [Live](https://hopeland-realestate.vercel.app) |
+| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)**<br><sub>Website for Meridian Quality Management Professionals. React + Vite.</sub> | JavaScript | 29 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
+| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)**<br><sub>Ten sample business websites (dental clinic, restaurant, real estate, salon, gym and more) used as design references.</sub> | TypeScript | 38 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
+| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)**<br><sub>Meridian Quality Management web app. React + Vite, deployed on Vercel.</sub> | HTML | 56 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) · [Live](https://meqmp.vercel.app) |
+| **[Meridian LMS](https://github.com/Muhammadd-01/Meridian_LMS)**<br><sub>Meridian LMS: front-end learning management system demo with course marketplace, course player and admin console.</sub> | JavaScript | 57 days ago | [Code](https://github.com/Muhammadd-01/Meridian_LMS) |
 <!-- LATEST-REPOS:END -->
 
 <details>

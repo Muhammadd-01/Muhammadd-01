@@ -316,12 +316,12 @@ const affan = {
 <!-- LATEST-REPOS:START -->
 | Project | Stack | Updated | Links |
 |---|---|---|---|
-| **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)**<br><sub>Meridian Quality Management: React + Supabase platform for a quality-management consultancy, with a WhatsApp service and admin tools.</sub> | JavaScript | today | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) |
-| **[Earth Scape](https://github.com/Muhammadd-01/Earth_Scape)** | Python | 8 days ago | [Code](https://github.com/Muhammadd-01/Earth_Scape) |
-| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)**<br><sub>HopeLand Real Estate: property listings website built with Next.js and Supabase.</sub> | TypeScript | 26 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) |
-| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)**<br><sub>Website for Meridian Quality Management Professionals. React + Vite.</sub> | JavaScript | 40 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
-| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)**<br><sub>Ten sample business websites (dental clinic, restaurant, real estate, salon, gym and more) used as design references.</sub> | TypeScript | 49 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
-| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)**<br><sub>Meridian Quality Management web app. React + Vite, deployed on Vercel.</sub> | HTML | 67 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) |
+| **[Meridian Quality Management](https://github.com/Muhammadd-01/Meridian-Quality-Management)**<br><sub>Meridian Quality Management: React + Supabase platform for a quality-management consultancy, with a WhatsApp service and admin tools.</sub> | JavaScript | yesterday | [Code](https://github.com/Muhammadd-01/Meridian-Quality-Management) |
+| **[Earth Scape](https://github.com/Muhammadd-01/Earth_Scape)** | Python | 9 days ago | [Code](https://github.com/Muhammadd-01/Earth_Scape) |
+| **[HopeLand RealEstate](https://github.com/Muhammadd-01/HopeLand_RealEstate)**<br><sub>HopeLand Real Estate: property listings website built with Next.js and Supabase.</sub> | TypeScript | 27 days ago | [Code](https://github.com/Muhammadd-01/HopeLand_RealEstate) |
+| **[MeridianWebsite](https://github.com/Muhammadd-01/MeridianWebsite)**<br><sub>Website for Meridian Quality Management Professionals. React + Vite.</sub> | JavaScript | 41 days ago | [Code](https://github.com/Muhammadd-01/MeridianWebsite) |
+| **[Reference Websites](https://github.com/Muhammadd-01/Reference_Websites)**<br><sub>Ten sample business websites (dental clinic, restaurant, real estate, salon, gym and more) used as design references.</sub> | TypeScript | 50 days ago | [Code](https://github.com/Muhammadd-01/Reference_Websites) |
+| **[Meqmp](https://github.com/Muhammadd-01/Meqmp)**<br><sub>Meridian Quality Management web app. React + Vite, deployed on Vercel.</sub> | HTML | 68 days ago | [Code](https://github.com/Muhammadd-01/Meqmp) |
 <!-- LATEST-REPOS:END -->
 
 <details>
